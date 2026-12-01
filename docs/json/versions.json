@@ -5,6 +5,11 @@
     "modules": true
   },
   {
+    "id": "valkey-9.2.1",
+    "released_at": "2026-11-26",
+    "modules": false
+  },
+  {
     "id": "valkey-9.2.0",
     "released_at": "2026-11-19",
     "modules": false
