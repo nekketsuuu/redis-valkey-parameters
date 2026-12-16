@@ -1,5 +1,10 @@
 [
   {
+    "id": "redis-8.12.2",
+    "released_at": "2026-12-08",
+    "modules": true
+  },
+  {
     "id": "redis-8.12.1",
     "released_at": "2026-12-04",
     "modules": true
@@ -10,6 +15,11 @@
     "modules": true
   },
   {
+    "id": "valkey-9.2.2",
+    "released_at": "2026-12-09",
+    "modules": false
+  },
+  {
     "id": "valkey-9.2.1",
     "released_at": "2026-11-26",
     "modules": false
@@ -18,6 +28,11 @@
     "id": "valkey-9.2.0",
     "released_at": "2026-11-19",
     "modules": false
+  },
+  {
+    "id": "redis-8.10.5",
+    "released_at": "2026-12-08",
+    "modules": true
   },
   {
     "id": "redis-8.10.4",
@@ -42,6 +57,11 @@
   {
     "id": "redis-8.10.0",
     "released_at": "2026-07-29",
+    "modules": true
+  },
+  {
+    "id": "redis-8.8.6",
+    "released_at": "2026-12-08",
     "modules": true
   },
   {
@@ -75,6 +95,11 @@
     "modules": true
   },
   {
+    "id": "valkey-9.1.5",
+    "released_at": "2026-12-09",
+    "modules": false
+  },
+  {
     "id": "valkey-9.1.4",
     "released_at": "2026-11-18",
     "modules": false
@@ -98,6 +123,11 @@
     "id": "valkey-9.1.0",
     "released_at": "2026-05-19",
     "modules": false
+  },
+  {
+    "id": "redis-8.6.10",
+    "released_at": "2026-12-08",
+    "modules": true
   },
   {
     "id": "redis-8.6.9",
@@ -147,6 +177,11 @@
   {
     "id": "redis-8.6.0",
     "released_at": "2026-02-10",
+    "modules": true
+  },
+  {
+    "id": "redis-8.4.10",
+    "released_at": "2026-12-08",
     "modules": true
   },
   {
@@ -200,6 +235,11 @@
     "modules": true
   },
   {
+    "id": "valkey-9.0.9",
+    "released_at": "2026-12-09",
+    "modules": false
+  },
+  {
     "id": "valkey-9.0.8",
     "released_at": "2026-11-18",
     "modules": false
@@ -243,6 +283,11 @@
     "id": "valkey-9.0.0",
     "released_at": "2025-10-21",
     "modules": false
+  },
+  {
+    "id": "redis-8.2.13",
+    "released_at": "2026-12-08",
+    "modules": true
   },
   {
     "id": "redis-8.2.12",
@@ -345,6 +390,11 @@
     "modules": true
   },
   {
+    "id": "valkey-8.1.13",
+    "released_at": "2026-12-09",
+    "modules": false
+  },
+  {
     "id": "valkey-8.1.12",
     "released_at": "2026-11-18",
     "modules": false
@@ -407,6 +457,11 @@
   {
     "id": "valkey-8.1.0",
     "released_at": "2025-03-31",
+    "modules": false
+  },
+  {
+    "id": "valkey-8.0.14",
+    "released_at": "2026-12-09",
     "modules": false
   },
   {
@@ -537,6 +592,11 @@
   {
     "id": "redis-7.4.0",
     "released_at": "2024-07-29",
+    "modules": false
+  },
+  {
+    "id": "valkey-7.2.17",
+    "released_at": "2026-12-09",
     "modules": false
   },
   {
